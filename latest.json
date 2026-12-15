@@ -1,19 +1,14 @@
 {
- "version": "2026-12-07.2",
- "file": "update_2026-12-07.2.enc",
- "url": "https://github.com/claudeevripidis-sudo/evripidis-updates/releases/download/Updates_evripidis/update_2026-12-07.2.enc",
- "size": 113584696,
- "sha256": "762419755d735e44da39ebd5cea7d90c9a9695fd684c05b48148c482efd60a4e",
- "zip_size": 85188462,
- "zip_sha256": "3266f482bfbbe8c4260eb467fa981b1e289a18d2ac8edab8ea9f9ee54de70083",
- "note": "Αυτόματη συμπλήρωση ERP μέσα στην εφαρμογή (erp_floors/) — δουλεύει και χωρίς το skill· prom-lista από την εφαρμογή",
- "published": "2026-12-07T11:01:18",
+ "version": "2026-12-15",
+ "file": "update_2026-12-15.enc",
+ "url": "https://github.com/claudeevripidis-sudo/evripidis-updates/releases/download/Updates_evripidis/update_2026-12-15.enc",
+ "size": 116489444,
+ "sha256": "5baf890b1ceacda7620ab9e49e51c5e21be93599e17a83905e35abe6607a764e",
+ "zip_size": 87367015,
+ "zip_sha256": "a4d16d6476cfdf06f2a14c4907cd2ad05dfd5edaa1f0e60d16105b6bd83ef03d",
+ "note": "Σήμερα (αρχική με εκκρεμότητες), καλύτερη αναζήτηση (ERP με τίτλο, αρχεία ημερών, greeklish, κάρτες), Οδηγός χρήσης με εικόνες, προφίλ & στατιστικά (Στάδιο 5)",
+ "published": "2026-12-15T14:33:47",
  "history": [
-  {
-   "version": "2026-10-13",
-   "note": "Φόρμα καταχώρησης χωρίς πάγωμα σε μεγάλα batch · ⚙ ρυθμίσεις (prom-lista, εξώφυλλα, AI, φάκελοι, διάγνωση) · σιωπηλή ενημέρωση prom-lista πριν το build · ενημερώσεις χωρίς pop-ups · σωστότερα Παραμύθια/Παιδική λογοτεχνία",
-   "published": "2026-10-13T11:46:55"
-  },
   {
    "version": "2026-10-14",
    "note": "Κρίση AI: 🧠 ανά πεδίο & όλη η εγγραφή σε βινύλια/βιβλία, login popup με «Δοκίμασε ξανά», ⛶ σε όλα τα pop-ups, μετακινούμενο popover γρήγορης διόρθωσης. Παραδείγματα ERP, σύντομη λίστα κατηγοριών, τεκμήρια, μάθηση από διορθώσεις· prompt ~37% μικρότερο.",
@@ -158,6 +153,11 @@
    "version": "2026-12-07.2",
    "note": "Αυτόματη συμπλήρωση ERP μέσα στην εφαρμογή (erp_floors/) — δουλεύει και χωρίς το skill· prom-lista από την εφαρμογή",
    "published": "2026-12-07T11:01:18"
+  },
+  {
+   "version": "2026-12-15",
+   "note": "Σήμερα (αρχική με εκκρεμότητες), καλύτερη αναζήτηση (ERP με τίτλο, αρχεία ημερών, greeklish, κάρτες), Οδηγός χρήσης με εικόνες, προφίλ & στατιστικά (Στάδιο 5)",
+   "published": "2026-12-15T14:33:47"
   }
  ]
 }
